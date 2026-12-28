@@ -1,0 +1,6 @@
+@import "tailwindcss";
+html,body,#root{height:100%;margin:0;overflow:hidden;background:#16211f;color:#eef2ef;font-family:Karla,sans-serif}
+h1,h2{font-family:Marcellus,serif}
+canvas{touch-action:none}
+.b{padding:.5rem .8rem;border:1px solid #ffffff30;border-radius:6px;background:#16211fd9;cursor:pointer}
+.b.on{background:#d9a441;color:#16211f;font-weight:700}
