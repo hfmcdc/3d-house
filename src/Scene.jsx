@@ -13,7 +13,7 @@ export function House({level,onRoom}) {
   const see = f => f <= level
   return <group>
     {slabs.filter(s=>see(s[0])).map(([f,x0,x1,d0,d1,t],i)=><Box key={'s'+i} {...{x0,x1,d0,d1}} y0={t-.14} y1={t} c={f===0?'#7f8b6c':f===2?'#a9a49a':'#c9b79c'}/>)}
-    <Box x0={-.1} x1={4.95} d0={4.3} d1={18.7} y0={0} y1={.012} c="#cbb89a"/>
+    <Box x0={-.1} x1={4.95} d0={4.3} d1={19} y0={0} y1={.012} c="#cbb89a"/>
     <Box x0={.9} x1={4.95} d0={-.1} d1={4.3} y0={0} y1={.014} c="#cbb89a"/>
     <Box x0={-1.3} x1={5.35} d0={-4.1} d1={-.1} y0={0} y1={.01} c="#9b5a45"/>
     <Box x0={-3} x1={7} d0={-7} d1={-4.3} y0={-.12} y1={-.02} c="#444a4d"/>
